@@ -1,485 +1,485 @@
 {
- "asof": "2026-12-13",
+ "asof": "2026-12-15",
  "source": "https://gasprices.aaa.com/?state=OH",
  "state": {
   "current": {
-   "regular": 2.8593,
-   "mid": 3.4119,
-   "premium": 3.9535,
-   "diesel": 5.1122
+   "regular": 2.7965,
+   "mid": 3.3458,
+   "premium": 3.8828,
+   "diesel": 5.0441
   },
   "yesterday": {
-   "regular": 2.8867,
-   "mid": 3.4458,
-   "premium": 3.989,
-   "diesel": 5.1378
+   "regular": 2.8373,
+   "mid": 3.3865,
+   "premium": 3.9222,
+   "diesel": 5.0933
   },
   "week ago": {
-   "regular": 2.855,
-   "mid": 3.3974,
-   "premium": 3.9434,
-   "diesel": 5.3586
+   "regular": 2.7927,
+   "mid": 3.3297,
+   "premium": 3.8732,
+   "diesel": 5.284
   },
   "month ago": {
-   "regular": 3.5791,
-   "mid": 4.1707,
-   "premium": 4.7155,
-   "diesel": 6.1492
+   "regular": 3.4783,
+   "mid": 4.056,
+   "premium": 4.599,
+   "diesel": 6.0955
   },
   "year ago": {
-   "regular": 2.8359,
-   "mid": 3.3864,
-   "premium": 3.8857,
-   "diesel": 3.6486
+   "regular": 2.8035,
+   "mid": 3.3413,
+   "premium": 3.8452,
+   "diesel": 3.6312
   }
  },
  "metros": {
   "Akron": {
    "current": {
-    "regular": 2.8605,
-    "mid": 3.4076,
-    "premium": 3.9309,
-    "diesel": 5.0968
+    "regular": 2.7762,
+    "mid": 3.3079,
+    "premium": 3.8506,
+    "diesel": 5.0353
    },
    "yesterday": {
-    "regular": 2.8891,
-    "mid": 3.4324,
-    "premium": 3.962,
-    "diesel": 5.0979
+    "regular": 2.8349,
+    "mid": 3.3706,
+    "premium": 3.8947,
+    "diesel": 5.0695
    },
    "week ago": {
-    "regular": 2.8606,
-    "mid": 3.4051,
-    "premium": 3.9312,
-    "diesel": 5.3343
+    "regular": 2.7695,
+    "mid": 3.2943,
+    "premium": 3.8348,
+    "diesel": 5.2311
    },
    "month ago": {
-    "regular": 3.5538,
-    "mid": 4.105,
-    "premium": 4.6406,
-    "diesel": 6.1786
+    "regular": 3.3966,
+    "mid": 3.9648,
+    "premium": 4.49,
+    "diesel": 6.1131
    },
    "year ago": {
-    "regular": 2.9066,
-    "mid": 3.4362,
-    "premium": 3.9372,
-    "diesel": 3.6607
+    "regular": 2.8758,
+    "mid": 3.391,
+    "premium": 3.8942,
+    "diesel": 3.6539
    }
   },
   "Canton-Massillon": {
    "current": {
-    "regular": 2.8708,
-    "mid": 3.3819,
-    "premium": 3.9082,
-    "diesel": 5.0889
+    "regular": 2.774,
+    "mid": 3.2873,
+    "premium": 3.7938,
+    "diesel": 5.0124
    },
    "yesterday": {
-    "regular": 2.9071,
-    "mid": 3.4277,
-    "premium": 3.9497,
-    "diesel": 5.1033
+    "regular": 2.8192,
+    "mid": 3.3416,
+    "premium": 3.8615,
+    "diesel": 5.0795
    },
    "week ago": {
-    "regular": 2.8445,
-    "mid": 3.3647,
-    "premium": 3.8952,
-    "diesel": 5.3347
+    "regular": 2.754,
+    "mid": 3.2689,
+    "premium": 3.7964,
+    "diesel": 5.2839
    },
    "month ago": {
-    "regular": 3.6235,
-    "mid": 4.1442,
-    "premium": 4.653,
-    "diesel": 6.1698
+    "regular": 3.504,
+    "mid": 4.0156,
+    "premium": 4.534,
+    "diesel": 6.1102
    },
    "year ago": {
-    "regular": 2.8932,
-    "mid": 3.4261,
-    "premium": 3.9099,
-    "diesel": 3.621
+    "regular": 2.8437,
+    "mid": 3.3766,
+    "premium": 3.8702,
+    "diesel": 3.6105
    }
   },
   "Cleveland-Lorain-Elyria": {
    "current": {
-    "regular": 2.8988,
-    "mid": 3.4992,
-    "premium": 4.0751,
-    "diesel": 5.5835
+    "regular": 2.852,
+    "mid": 3.4627,
+    "premium": 4.0064,
+    "diesel": 5.5452
    },
    "yesterday": {
-    "regular": 2.9189,
-    "mid": 3.526,
-    "premium": 4.0841,
-    "diesel": 5.6159
+    "regular": 2.8808,
+    "mid": 3.4867,
+    "premium": 4.0424,
+    "diesel": 5.5814
    },
    "week ago": {
-    "regular": 2.9068,
-    "mid": 3.4789,
-    "premium": 4.0585,
-    "diesel": 5.7607
+    "regular": 2.8616,
+    "mid": 3.4455,
+    "premium": 4.0154,
+    "diesel": 5.6932
    },
    "month ago": {
-    "regular": 3.6361,
-    "mid": 4.3488,
-    "premium": 4.9348,
-    "diesel": 6.3753
+    "regular": 3.5096,
+    "mid": 4.1711,
+    "premium": 4.7265,
+    "diesel": 6.3232
    },
    "year ago": {
-    "regular": 2.8607,
-    "mid": 3.4746,
-    "premium": 3.9861,
-    "diesel": 3.7116
+    "regular": 2.8523,
+    "mid": 3.4456,
+    "premium": 3.9677,
+    "diesel": 3.6965
    }
   },
   "Columbus": {
    "current": {
-    "regular": 2.8931,
-    "mid": 3.433,
-    "premium": 3.9729,
-    "diesel": 5.5053
+    "regular": 2.8332,
+    "mid": 3.3778,
+    "premium": 3.9098,
+    "diesel": 5.4704
    },
    "yesterday": {
-    "regular": 2.9246,
-    "mid": 3.4653,
-    "premium": 4.0058,
-    "diesel": 5.5185
+    "regular": 2.8721,
+    "mid": 3.4154,
+    "premium": 3.9421,
+    "diesel": 5.4996
    },
    "week ago": {
-    "regular": 2.8712,
-    "mid": 3.4161,
-    "premium": 3.9593,
-    "diesel": 5.7602
+    "regular": 2.8075,
+    "mid": 3.3504,
+    "premium": 3.882,
+    "diesel": 5.6163
    },
    "month ago": {
-    "regular": 3.589,
-    "mid": 4.144,
-    "premium": 4.6876,
-    "diesel": 6.2849
+    "regular": 3.5147,
+    "mid": 4.0768,
+    "premium": 4.6215,
+    "diesel": 6.2561
    },
    "year ago": {
-    "regular": 2.8932,
-    "mid": 3.4253,
-    "premium": 3.9153,
-    "diesel": 3.705
+    "regular": 2.8554,
+    "mid": 3.3753,
+    "premium": 3.8781,
+    "diesel": 3.6803
    }
   },
   "Dayton": {
    "current": {
-    "regular": 2.8125,
-    "mid": 3.3686,
-    "premium": 3.895,
-    "diesel": 4.6763
+    "regular": 2.7238,
+    "mid": 3.2725,
+    "premium": 3.8155,
+    "diesel": 4.6213
    },
    "yesterday": {
-    "regular": 2.8454,
-    "mid": 3.4152,
-    "premium": 3.9497,
-    "diesel": 4.702
+    "regular": 2.7848,
+    "mid": 3.3248,
+    "premium": 3.8628,
+    "diesel": 4.6517
    },
    "week ago": {
-    "regular": 2.7807,
-    "mid": 3.3279,
-    "premium": 3.8807,
-    "diesel": 4.9579
+    "regular": 2.7062,
+    "mid": 3.2561,
+    "premium": 3.8016,
+    "diesel": 4.8826
    },
    "month ago": {
-    "regular": 3.4689,
-    "mid": 4.0528,
-    "premium": 4.5971,
-    "diesel": 5.9702
+    "regular": 3.3699,
+    "mid": 3.9609,
+    "premium": 4.5035,
+    "diesel": 5.8857
    },
    "year ago": {
-    "regular": 2.7883,
-    "mid": 3.3262,
-    "premium": 3.8377,
-    "diesel": 3.5833
+    "regular": 2.7468,
+    "mid": 3.2771,
+    "premium": 3.7856,
+    "diesel": 3.5821
    }
   },
   "Toledo": {
    "current": {
-    "regular": 2.7942,
-    "mid": 3.3258,
-    "premium": 3.8599,
-    "diesel": 4.6763
+    "regular": 2.6956,
+    "mid": 3.2134,
+    "premium": 3.7265,
+    "diesel": 4.6213
    },
    "yesterday": {
-    "regular": 2.8341,
-    "mid": 3.3833,
-    "premium": 3.9314,
-    "diesel": 4.7093
+    "regular": 2.7491,
+    "mid": 3.2726,
+    "premium": 3.8024,
+    "diesel": 4.6368
    },
    "week ago": {
-    "regular": 2.7342,
-    "mid": 3.2837,
-    "premium": 3.8016,
-    "diesel": 4.8434
+    "regular": 2.6325,
+    "mid": 3.1625,
+    "premium": 3.6972,
+    "diesel": 4.7502
    },
    "month ago": {
-    "regular": 3.4913,
-    "mid": 4.0629,
-    "premium": 4.5891,
-    "diesel": 6.0524
+    "regular": 3.3836,
+    "mid": 3.9498,
+    "premium": 4.4955,
+    "diesel": 5.9756
    },
    "year ago": {
-    "regular": 2.8641,
-    "mid": 3.3936,
-    "premium": 3.9045,
-    "diesel": 3.6365
+    "regular": 2.8181,
+    "mid": 3.3274,
+    "premium": 3.8395,
+    "diesel": 3.6282
    }
   },
   "Youngstown-Warren": {
    "current": {
-    "regular": 2.8253,
-    "mid": 3.4388,
-    "premium": 4.0072,
-    "diesel": 5.1979
+    "regular": 2.7534,
+    "mid": 3.3307,
+    "premium": 3.9132,
+    "diesel": 5.1081
    },
    "yesterday": {
-    "regular": 2.8514,
-    "mid": 3.4701,
-    "premium": 4.0287,
-    "diesel": 5.2178
+    "regular": 2.8045,
+    "mid": 3.3976,
+    "premium": 3.9573,
+    "diesel": 5.1925
    },
    "week ago": {
-    "regular": 2.8333,
-    "mid": 3.4145,
-    "premium": 3.9694,
-    "diesel": 5.3998
+    "regular": 2.739,
+    "mid": 3.3071,
+    "premium": 3.8683,
+    "diesel": 5.3334
    },
    "month ago": {
-    "regular": 3.6513,
-    "mid": 4.3005,
-    "premium": 4.874,
-    "diesel": 6.1394
+    "regular": 3.5099,
+    "mid": 4.169,
+    "premium": 4.7443,
+    "diesel": 6.0871
    },
    "year ago": {
-    "regular": 2.7844,
-    "mid": 3.3631,
-    "premium": 3.8661,
-    "diesel": 3.6261
+    "regular": 2.7414,
+    "mid": 3.3189,
+    "premium": 3.8115,
+    "diesel": 3.6325
    }
   },
   "Cincinnati (OH only)": {
    "current": {
-    "regular": 2.7958,
-    "mid": 3.3179,
-    "premium": 3.8643,
-    "diesel": 4.9689
+    "regular": 2.7334,
+    "mid": 3.2449,
+    "premium": 3.7918,
+    "diesel": 4.8928
    },
    "yesterday": {
-    "regular": 2.8302,
-    "mid": 3.3612,
-    "premium": 3.9182,
-    "diesel": 5.0121
+    "regular": 2.7777,
+    "mid": 3.2849,
+    "premium": 3.8414,
+    "diesel": 4.9373
    },
    "week ago": {
-    "regular": 2.8005,
-    "mid": 3.3081,
-    "premium": 3.8642,
-    "diesel": 5.2556
+    "regular": 2.7399,
+    "mid": 3.2382,
+    "premium": 3.7971,
+    "diesel": 5.198
    },
    "month ago": {
-    "regular": 3.5472,
-    "mid": 4.1009,
-    "premium": 4.6515,
-    "diesel": 6.0746
+    "regular": 3.4599,
+    "mid": 4.0173,
+    "premium": 4.5827,
+    "diesel": 6.0201
    },
    "year ago": {
-    "regular": 2.8195,
-    "mid": 3.3338,
-    "premium": 3.8383,
-    "diesel": 3.6043
+    "regular": 2.7739,
+    "mid": 3.2725,
+    "premium": 3.7684,
+    "diesel": 3.5804
    }
   },
   "Belmont County": {
    "current": {
-    "regular": 2.8465,
-    "mid": 3.4745,
-    "premium": 3.963,
-    "diesel": 5.1268
+    "regular": 2.8113,
+    "mid": 3.434,
+    "premium": 3.9166,
+    "diesel": 5.0835
    },
    "yesterday": {
-    "regular": 2.8685,
-    "mid": 3.4758,
-    "premium": 3.9661,
-    "diesel": 5.1686
+    "regular": 2.8425,
+    "mid": 3.459,
+    "premium": 3.8944,
+    "diesel": 5.1123
    },
    "week ago": {
-    "regular": 2.9006,
-    "mid": 3.5053,
-    "premium": 4.0619,
-    "diesel": 5.3669
+    "regular": 2.8617,
+    "mid": 3.4478,
+    "premium": 3.9772,
+    "diesel": 5.3414
    },
    "month ago": {
-    "regular": 3.6323,
-    "mid": 4.3747,
-    "premium": 4.872,
-    "diesel": 6.2357
+    "regular": 3.5395,
+    "mid": 4.2535,
+    "premium": 4.6899,
+    "diesel": 6.2017
    },
    "year ago": {
-    "regular": 2.6944,
-    "mid": 3.2664,
-    "premium": 3.8619,
-    "diesel": 3.7086
+    "regular": 2.6962,
+    "mid": 3.2785,
+    "premium": 3.8008,
+    "diesel": 3.6968
    }
   },
   "Lawerence County": {
    "current": {
-    "regular": 2.9773,
-    "mid": 3.476,
-    "premium": 3.9832,
-    "diesel": 5.4598
+    "regular": 2.92,
+    "mid": 3.4099,
+    "premium": 3.9069,
+    "diesel": 5.3863
    },
    "yesterday": {
-    "regular": 3.0011,
-    "mid": 3.489,
-    "premium": 3.989,
-    "diesel": 5.4721
+    "regular": 2.9523,
+    "mid": 3.449,
+    "premium": 3.9252,
+    "diesel": 5.4219
    },
    "week ago": {
-    "regular": 3.0761,
-    "mid": 3.579,
-    "premium": 4.0505,
-    "diesel": 5.6423
+    "regular": 3.0467,
+    "mid": 3.5657,
+    "premium": 4.0559,
+    "diesel": 5.614
    },
    "month ago": {
-    "regular": 3.789,
-    "mid": 4.2972,
-    "premium": 4.7721,
-    "diesel": 5.9859
+    "regular": 3.7035,
+    "mid": 4.2148,
+    "premium": 4.7082,
+    "diesel": 6.023
    },
    "year ago": {
-    "regular": 2.9411,
-    "mid": 3.4746,
-    "premium": 3.9523,
-    "diesel": 3.7947
+    "regular": 2.9123,
+    "mid": 3.4201,
+    "premium": 3.9165,
+    "diesel": 3.8117
    }
   },
   "Lima": {
    "current": {
-    "regular": 2.8132,
-    "mid": 3.3542,
-    "premium": 3.8579,
-    "diesel": 4.5187
+    "regular": 2.7157,
+    "mid": 3.2707,
+    "premium": 3.7821,
+    "diesel": 4.4237
    },
    "yesterday": {
-    "regular": 2.8505,
-    "mid": 3.3871,
-    "premium": 3.9319,
-    "diesel": 4.5504
+    "regular": 2.7771,
+    "mid": 3.3163,
+    "premium": 3.8194,
+    "diesel": 4.4294
    },
    "week ago": {
-    "regular": 2.793,
-    "mid": 3.4098,
-    "premium": 3.9116,
-    "diesel": 4.8754
+    "regular": 2.6547,
+    "mid": 3.2063,
+    "premium": 3.8383,
+    "diesel": 4.8271
    },
    "month ago": {
-    "regular": 3.229,
-    "mid": 3.7957,
-    "premium": 4.328,
-    "diesel": 5.878
+    "regular": 3.0403,
+    "mid": 3.6849,
+    "premium": 4.1617,
+    "diesel": 5.7827
    },
    "year ago": {
-    "regular": 2.698,
-    "mid": 3.3663,
-    "premium": 3.7968,
-    "diesel": 3.5029
+    "regular": 2.6643,
+    "mid": 3.2779,
+    "premium": 3.7898,
+    "diesel": 3.4872
    }
   },
   "Mansfield": {
    "current": {
-    "regular": 2.8588,
-    "mid": 3.4275,
-    "premium": 3.9464,
-    "diesel": 5.2385
+    "regular": 2.7888,
+    "mid": 3.3238,
+    "premium": 3.8353,
+    "diesel": 5.2059
    },
    "yesterday": {
-    "regular": 2.8705,
-    "mid": 3.434,
-    "premium": 3.9596,
-    "diesel": 5.2598
+    "regular": 2.8472,
+    "mid": 3.3953,
+    "premium": 3.9145,
+    "diesel": 5.2608
    },
    "week ago": {
-    "regular": 2.8118,
-    "mid": 3.3408,
-    "premium": 3.8714,
-    "diesel": 5.5004
+    "regular": 2.7382,
+    "mid": 3.289,
+    "premium": 3.8512,
+    "diesel": 5.4902
    },
    "month ago": {
-    "regular": 3.655,
-    "mid": 4.2018,
-    "premium": 4.7626,
-    "diesel": 6.1706
+    "regular": 3.5455,
+    "mid": 4.109,
+    "premium": 4.6493,
+    "diesel": 6.1377
    },
    "year ago": {
-    "regular": 2.8488,
-    "mid": 3.422,
-    "premium": 3.9387,
-    "diesel": 3.6859
+    "regular": 2.8232,
+    "mid": 3.3925,
+    "premium": 3.9013,
+    "diesel": 3.6727
    }
   },
   "Springfield": {
    "current": {
-    "regular": 2.8262,
-    "mid": 3.3607,
-    "premium": 3.8603,
-    "diesel": 4.558
+    "regular": 2.7594,
+    "mid": 3.3224,
+    "premium": 3.8063,
+    "diesel": 4.5025
    },
    "yesterday": {
-    "regular": 2.8469,
-    "mid": 3.4293,
-    "premium": 3.9028,
-    "diesel": 4.5918
+    "regular": 2.8039,
+    "mid": 3.3403,
+    "premium": 3.8199,
+    "diesel": 4.5147
    },
    "week ago": {
-    "regular": 2.7731,
-    "mid": 3.3171,
-    "premium": 3.8299,
-    "diesel": 4.8952
+    "regular": 2.7128,
+    "mid": 3.2305,
+    "premium": 3.7427,
+    "diesel": 4.7921
    },
    "month ago": {
-    "regular": 3.5755,
-    "mid": 4.1904,
-    "premium": 4.7106,
-    "diesel": 5.9502
+    "regular": 3.4875,
+    "mid": 4.0611,
+    "premium": 4.5587,
+    "diesel": 5.9095
    },
    "year ago": {
-    "regular": 2.8559,
-    "mid": 3.3578,
-    "premium": 3.8685,
-    "diesel": 3.5373
+    "regular": 2.8149,
+    "mid": 3.3357,
+    "premium": 3.8403,
+    "diesel": 3.5232
    }
   },
   "Steubenville-Weirton (OH only)": {
    "current": {
-    "regular": 2.934,
-    "mid": 3.4769,
-    "premium": 3.9707,
-    "diesel": 5.1978
+    "regular": 2.8867,
+    "mid": 3.4046,
+    "premium": 3.9112,
+    "diesel": 5.0696
    },
    "yesterday": {
-    "regular": 2.9436,
-    "mid": 3.4782,
-    "premium": 3.9607,
-    "diesel": 5.2504
+    "regular": 2.9286,
+    "mid": 3.486,
+    "premium": 3.9399,
+    "diesel": 5.1243
    },
    "week ago": {
-    "regular": 2.9078,
-    "mid": 3.4373,
-    "premium": 3.8623,
-    "diesel": 5.529
+    "regular": 2.8783,
+    "mid": 3.4133,
+    "premium": 3.939,
+    "diesel": 5.4834
    },
    "month ago": {
-    "regular": 3.7281,
-    "mid": 4.3065,
-    "premium": 4.7181,
-    "diesel": 6.2466
+    "regular": 3.6669,
+    "mid": 4.1415,
+    "premium": 4.5868,
+    "diesel": 6.2225
    },
    "year ago": {
-    "regular": 2.8935,
-    "mid": 3.4178,
-    "premium": 3.8683,
-    "diesel": 3.7384
+    "regular": 2.866,
+    "mid": 3.3436,
+    "premium": 3.8447,
+    "diesel": 3.727
    }
   }
  }
